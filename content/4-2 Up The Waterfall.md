@@ -19,7 +19,7 @@ you can skip part of the level with a tight jump off of [this](https://youtu.be/
 
 [[Pasted image 20240621220022.png|this]] box is sus; sometimes you can just fall through the ground when stomping it (to fall through the ground, do you have to hold the stomp all the way through, such that you stomp on the ground as well?)
 
-A *different* box gave [[Turbomošt]] a strange [[Upwarp]] instead ([2026-07-23](https://discord.com/channels/313375426112389123/408694062862958592/1529857372619669555)): Croc stomped, hung in the air for a moment, and then warped to a point high above. It has not been replicated
+A *different* box gave [[Turbomost|Turbomošt]] a strange [[Upwarp]] instead ([2026-07-23](https://discord.com/channels/313375426112389123/408694062862958592/1529857372619669555)): Croc stomped, hung in the air for a moment, and then warped to a point high above. It has not been replicated
 
 some [[Upwarp]]s in this level, such as [[Pasted image 20240621220614.png|this one]], you can fall through the ground if you aren't careful
 
